@@ -1,138 +1,489 @@
-<!-- Uday Kumar | GitHub Profile README -->
+<!-- ================= HEADER ================= -->
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:123B56,100:168C9E&amp;height=220&amp;section=header&amp;text=Uday%20Kumar&amp;fontSize=64&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Electronics%20%7C%20AI%20%7C%20Research&amp;descSize=19&amp;descAlignY=57&amp;animation=fadeIn" alt="Uday Kumar — Electronics, AI and Research" />  <h3>Electronics &amp; Communication Engineering | NIT Calicut</h3>  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3500&amp;pause=800&amp;color=24B8C4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Exploring+AI+and+Deep+Learning;Scientific+Machine+Learning;Computer+Vision+and+Signal+Processing;Building+Intelligent+Engineering+Systems" alt="AI, deep learning, scientific machine learning, computer vision and signal processing" />
-  </a>  <p>Exploring the intersection of intelligent software, scientific research, and engineering.</p>  <a href="https://www.linkedin.com/in/uday-kumar-2ba366291"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:uday739987@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-<a href="https://github.com/Uday-Kumar193/udaykr-portfolio"><img src="https://img.shields.io/badge/Portfolio_Code-168C9E?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="Portfolio source code" /></a>
-<a href="https://github.com/Uday-Kumar193?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="All repositories" /></a>
-  <!-- Resume: add assets/resume.pdf, then uncomment the link below.
-  <a href="assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge&amp;logo=googledrive&amp;logoColor=white" alt="Resume PDF" /></a>
-  -->  <p>
-    <a href="https://github.com/Uday-Kumar193?tab=followers"><img src="https://img.shields.io/github/followers/Uday-Kumar193?label=Followers&amp;style=flat-square&amp;color=168C9E" alt="GitHub followers" /></a>
-    <a href="https://github.com/Uday-Kumar193?tab=repositories"><img src="https://img.shields.io/github/stars/Uday-Kumar193?affiliations=OWNER&amp;style=flat-square&amp;color=168C9E&amp;label=Stars" alt="Repository stars" /></a>
-  </p>  <p><a href="#about-me">About</a> &nbsp;•&nbsp; <a href="#research">Research</a> &nbsp;•&nbsp; <a href="#projects">Projects</a> &nbsp;•&nbsp; <a href="#experience">Experience</a> &nbsp;•&nbsp; <a href="#tech-stack">Tech Stack</a> &nbsp;•&nbsp; <a href="#github-activity">Activity</a></p>
-</div>About Me
-I'm a final-year Electronics and Communication Engineering undergraduate at National Institute of Technology Calicut, interested in applying deep learning, signal processing, and software development to real-world engineering problems.
-	
-🎓 Education	B.Tech, Electronics & Communication Engineering — NIT Calicut
-🧬 Current focus	Deep learning for protein function prediction
-🔬 Research interests	Scientific ML, computer vision, NLP, signal processing
-🛰️ Engineering interests	Embedded systems, control systems, aerospace applications
-🌱 Learning	Advanced deep learning, C++, DSA, model optimization
-🤝 Collaboration interests	AI for science, ML applications, engineering projects
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123B56,100:168C9E&height=220&section=header&text=Uday%20Kumar&fontSize=65&fontColor=FFFFFF&fontAlignY=35&desc=Electronics%20%7C%20AI%20%7C%20Research&descSize=19&descAlignY=57&animation=fadeIn" alt="Uday Kumar"/>
 
-Research
-🧬 CAFA-6 — Protein Function Prediction
-   
-Exploring multi-label protein function prediction through protein language models and the hierarchical structure of Gene Ontology (GO).
-- Developing an ontology-aware deep learning approach.
-- Working with ESM-2 embeddings and GO term relationships.
-- Investigating how biological knowledge can inform model predictions.
-Protein sequences → ESM-2 embeddings → Multi-label predictor → GO term predictions
-<!-- Add the research repository link here when its URL is confirmed. -->🌍 Seismic P-Wave Detection
-  
-Developed a signal-processing and deep-learning pipeline for seismic P-wave detection using the STEAD dataset.
-- Applied short-time Fourier transform (STFT) to represent waveforms in the time-frequency domain.
-- Designed a hybrid CNN–BiLSTM model for spatial and temporal feature extraction.
-- Explored seismic phase detection for earthquake early-warning applications.
-Seismic waveform → STFT spectrogram → CNN + BiLSTM → P-wave detection
-<!-- Add the seismic repository link here when its URL is confirmed. -->Projects
+<h3>Electronics & Communication Engineering | NIT Calicut</h3>
+
+<a href="https://github.com/DenverCoder1/readme-typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3500&pause=1000&color=24B8C4&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+and+Deep+Learning;Scientific+Machine+Learning;Computer+Vision+and+Signal+Processing;Building+Intelligent+Engineering+Systems;Always+Learning+New+Technologies" alt="Typing Animation"/>
+</a>
+
+<p>
+  <i>Exploring the intersection of intelligent software, scientific research, and engineering.</i>
+</p>
+
+<!-- ================= SOCIAL LINKS ================= -->
+
+<a href="https://www.linkedin.com/in/uday-kumar-2ba366291">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:uday739987@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Uday-Kumar193/udaykr-portfolio">
+  <img src="https://img.shields.io/badge/Portfolio-168C9E?style=for-the-badge&logo=react&logoColor=white"/>
+</a>
+<a href="https://github.com/Uday-Kumar193?tab=repositories">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+<!-- Uncomment after uploading your resume to assets/resume.pdf
+
+<a href="assets/resume.pdf">
+  <img src="https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge&logo=googledrive&logoColor=white"/>
+</a>
+
+-->
+
+<img src="https://komarev.com/ghpvc/?username=Uday-Kumar193&label=Profile%20Views&color=168C9E&style=flat-square" alt="Profile views"/>
+
+<a href="https://github.com/Uday-Kumar193?tab=followers">
+  <img src="https://img.shields.io/github/followers/Uday-Kumar193?label=Followers&style=flat-square&color=168C9E"/>
+</a>
+
+<a href="https://github.com/Uday-Kumar193?tab=repositories">
+  <img src="https://img.shields.io/github/stars/Uday-Kumar193?affiliations=OWNER&label=Total%20Stars&style=flat-square&color=168C9E"/>
+</a>
+
+<br><br>
+
+<a href="#about-me">About</a> •
+<a href="#research">Research</a> •
+<a href="#projects">Projects</a> •
+<a href="#experience">Experience</a> •
+<a href="#tech-stack">Tech Stack</a> •
+<a href="#github-activity">Activity</a>
+
+</div>
+
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+## About Me
+
+I am a final-year **Electronics and Communication Engineering undergraduate at NIT Calicut**, passionate about Artificial Intelligence, Deep Learning, Signal Processing, and intelligent engineering systems.
+
+I am currently exploring the application of deep learning to **protein function prediction and scientific research**.
+
+| Category | Details |
+| :--- | :--- |
+| 🎓 Education | B.Tech in ECE — NIT Calicut |
+| 🧬 Current Research | Protein Function Prediction |
+| 🔬 Research Interests | Scientific ML, Computer Vision, NLP |
+| 📡 Engineering Interests | Signal Processing, Embedded Systems, Control Systems |
+| 🌱 Currently Learning | Advanced Deep Learning, C++, DSA, Model Optimization |
+| 🤝 Collaboration | AI/ML, Scientific Research, Engineering Projects |
+
+### My Technical Profile
+
+    Name          : Uday Kumar
+    Institute     : NIT Calicut
+    Department    : Electronics and Communication Engineering
+    Interests     : AI, ML, Deep Learning, Signal Processing
+    Research      : Protein Function Prediction
+    Languages     : Python, C++, MATLAB, JavaScript, SQL
+    Goal          : Build intelligent solutions for real-world problems
+
+---
+
+<!-- ================= RESEARCH ================= -->
+
+## Research
+
+### 🧬 CAFA-6 — Protein Function Prediction
+
+Developing an ontology-aware deep learning approach for multi-label protein function prediction.
+
+**Technologies**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![ESM-2](https://img.shields.io/badge/ESM--2-168C9E?style=flat-square)
+![Bioinformatics](https://img.shields.io/badge/Bioinformatics-7C3AED?style=flat-square)
+
+- Exploring protein language model embeddings.
+- Working with ESM-2 and Gene Ontology relationships.
+- Developing multi-label classification approaches.
+- Investigating ontology-aware prediction methods.
+
+**Research Pipeline**
+
+    Protein Sequences
+           |
+           v
+    ESM-2 Embeddings
+           |
+           v
+    Deep Learning Model
+           |
+           v
+    Multi-label Classification
+           |
+           v
+    Gene Ontology Predictions
+
+<!-- Add the research repository URL when available. -->
+
+### 🌍 Seismic P-Wave Detection
+
+Developed a deep learning and signal processing pipeline for detecting seismic P-waves using the STEAD dataset.
+
+**Technologies**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CNN](https://img.shields.io/badge/CNN-168C9E?style=flat-square)
+![BiLSTM](https://img.shields.io/badge/BiLSTM-7C3AED?style=flat-square)
+![STFT](https://img.shields.io/badge/STFT-00599C?style=flat-square)
+![STEAD](https://img.shields.io/badge/STEAD-Dataset-EF4444?style=flat-square)
+
+- Applied Short-Time Fourier Transform to seismic waveforms.
+- Designed a hybrid CNN–BiLSTM architecture.
+- Extracted spatial and temporal signal features.
+- Explored earthquake early-warning applications.
+
+**Research Pipeline**
+
+    Seismic Waveform
+           |
+           v
+    Signal Preprocessing
+           |
+           v
+    STFT Spectrogram
+           |
+           v
+    CNN + BiLSTM
+           |
+           v
+    P-Wave Detection
+
+<!-- Add the seismic repository URL when available. -->
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## Projects
+
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛰️ Ground Control Software</h3>
-      <p>A browser-based dashboard for visualizing CanSat mission telemetry and operational data.</p>
-      <p><code>JavaScript</code> <code>HTML</code> <code>Web Development</code></p>
-      <a href="https://github.com/Uday-Kumar193/Ground-Control-Software-GCS-"><img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ground control software source" /></a>
-      <br />
-      <img src="https://img.shields.io/github/stars/Uday-Kumar193/Ground-Control-Software-GCS-?style=flat-square&amp;color=168C9E" alt="Ground control software stars" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 Movie Recommender</h3>
-      <p>Recommends similar movies using metadata-based similarity and enriches results with posters, genres, and TMDb links.</p>
-      <p><code>Python</code> <code>Streamlit</code> <code>Cosine Similarity</code> <code>TMDb API</code></p>
-      <a href="https://github.com/Uday-Kumar193/Movies-Recommender-System"><img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Movie recommender source" /></a>
-      <a href="https://movies-recommender-system-kbdf.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-168C9E?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Movie recommender demo" /></a>
-      <br />
-      <img src="https://img.shields.io/github/stars/Uday-Kumar193/Movies-Recommender-System?style=flat-square&amp;color=168C9E" alt="Movie recommender stars" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📩 SMS Spam Classifier</h3>
-      <p>Classifies SMS text as spam or legitimate using NLP preprocessing, TF-IDF features, and a machine learning model.</p>
-      <p><code>Python</code> <code>NLTK</code> <code>Scikit-learn</code> <code>Streamlit</code></p>
-      <a href="https://github.com/Uday-Kumar193/sms-spam--classifier"><img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SMS spam classifier source" /></a>
-      <a href="https://sms-spam-classifier-hizh.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-168C9E?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="SMS spam classifier demo" /></a>
-      <br />
-      <img src="https://img.shields.io/github/stars/Uday-Kumar193/sms-spam--classifier?style=flat-square&amp;color=168C9E" alt="SMS spam classifier stars" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Developer Portfolio</h3>
-      <p>A personal React website showcasing my technical interests, skills, projects, and engineering journey.</p>
-      <p><code>React</code> <code>JavaScript</code> <code>Web Development</code></p>
-      <a href="https://github.com/Uday-Kumar193/udaykr-portfolio"><img src="https://img.shields.io/badge/Source_Code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Developer portfolio source" /></a>
-      <br />
-      <img src="https://img.shields.io/github/stars/Uday-Kumar193/udaykr-portfolio?style=flat-square&amp;color=168C9E" alt="Developer portfolio stars" />
-    </td>
-  </tr>
-</table><div align="center">
-  <a href="https://github.com/Uday-Kumar193?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Projects-168C9E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore all repositories" /></a>
-</div>Experience
-🛰️ India Space Lab
-Summer Internship & Technical Training Program · April 2024 – June 2024
-- Developed a Ground Control Software (GCS) interface for CanSat missions, with a focus on real-time telemetry visualization.
-- Worked on drone guidance and control simulations using Python.
-- Performed FEM/CFD simulations of rocket fins using SimScale and documented the findings.
-- Gained practical exposure to aerospace systems, controls, simulation, and software engineering.
-Tech Stack
+<tr>
+<td width="50%" valign="top">
+
+<h3>🛰️ Ground Control Software</h3>
+
+<p>A browser-based dashboard for CanSat mission telemetry visualization and operational data monitoring.</p>
+
+<p>
+<code>JavaScript</code>
+<code>HTML</code>
+<code>Web Development</code>
+</p>
+
+<a href="https://github.com/Uday-Kumar193/Ground-Control-Software-GCS-">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/github/stars/Uday-Kumar193/Ground-Control-Software-GCS-?style=flat-square&color=168C9E"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🎬 Movie Recommendation System</h3>
+
+<p>A content-based recommendation engine using movie metadata, cosine similarity, and the TMDb API.</p>
+
+<p>
+<code>Python</code>
+<code>Machine Learning</code>
+<code>Streamlit</code>
+<code>TMDb API</code>
+</p>
+
+<a href="https://github.com/Uday-Kumar193/Movies-Recommender-System">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://movies-recommender-system-kbdf.onrender.com">
+<img src="https://img.shields.io/badge/Live_Demo-168C9E?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/github/stars/Uday-Kumar193/Movies-Recommender-System?style=flat-square&color=168C9E"/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🤖 SMS Spam Classifier</h3>
+
+<p>An NLP-based machine learning application for classifying SMS messages as spam or legitimate.</p>
+
+<p>
+<code>Python</code>
+<code>NLTK</code>
+<code>TF-IDF</code>
+<code>Scikit-learn</code>
+<code>Streamlit</code>
+</p>
+
+<a href="https://github.com/Uday-Kumar193/sms-spam--classifier">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://sms-spam-classifier-hizh.onrender.com">
+<img src="https://img.shields.io/badge/Live_Demo-168C9E?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/github/stars/Uday-Kumar193/sms-spam--classifier?style=flat-square&color=168C9E"/>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🌐 Developer Portfolio</h3>
+
+<p>A personal React website showcasing my technical skills, projects, research, and engineering journey.</p>
+
+<p>
+<code>React</code>
+<code>JavaScript</code>
+<code>Web Development</code>
+</p>
+
+<a href="https://github.com/Uday-Kumar193/udaykr-portfolio">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/github/stars/Uday-Kumar193/udaykr-portfolio?style=flat-square&color=168C9E"/>
+
+</td>
+</tr>
+</table>
+
 <div align="center">
-  <h4>Programming &amp; Web Development</h4>
-  <img src="https://skillicons.dev/icons?i=py,cpp,matlab,js,html,react&amp;theme=dark&amp;perline=6" alt="Python, C++, MATLAB, JavaScript, HTML, React" />
-  <br />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="SQL" />
-  <h4>Artificial Intelligence &amp; Machine Learning</h4>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&amp;theme=dark&amp;perline=6" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" />
-  <br />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/NLTK-NLP-168C9E?style=flat-square" alt="NLTK" />
-  <h4>Developer Tools &amp; Engineering</h4>
-  <img src="https://skillicons.dev/icons?i=git,github&amp;theme=dark" alt="Git and GitHub" />
-  <br />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/SimScale-0080FF?style=flat-square" alt="SimScale" />
-</div><details>
-  <summary><b>Technical interests &amp; concepts</b></summary>- Machine learning: feature extraction, classification, recommendation systems, model evaluation.
-- Deep learning: convolutional neural networks, recurrent models, protein language model embeddings.
-- Signal processing: time-frequency analysis, STFT, seismic signal interpretation.
-- Scientific AI: multi-label classification, ontology-aware modeling, biological sequence representation.
-- Engineering: telemetry dashboards, drone simulations, control systems, FEM/CFD.
-</details>GitHub Activity
+
+<a href="https://github.com/Uday-Kumar193?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-168C9E?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<!-- ================= EXPERIENCE ================= -->
+
+## Experience
+
+### 🛰️ India Space Lab
+
+**Summer Internship & Technical Training Program**
+
+*April 2024 – June 2024*
+
+- Developed Ground Control Software for CanSat missions.
+- Worked on real-time telemetry visualization.
+- Performed drone guidance and control simulations using Python.
+- Conducted FEM/CFD analysis of rocket fins using SimScale.
+- Documented simulation results and technical findings.
+- Gained exposure to aerospace systems and control engineering.
+
+![Aerospace](https://img.shields.io/badge/Aerospace-123B56?style=flat-square)
+![Control Systems](https://img.shields.io/badge/Control_Systems-168C9E?style=flat-square)
+![Simulation](https://img.shields.io/badge/Simulation-7C3AED?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+---
+
+<!-- ================= TECHNOLOGIES ================= -->
+
+## Tech Stack
+
 <div align="center">
-  <a href="https://github.com/Uday-Kumar193?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=Uday-Kumar193&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;hide_rank=true&amp;title_color=24B8C4&amp;icon_color=24B8C4" alt="GitHub statistics" /></a>
-  <a href="https://github.com/Uday-Kumar193?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uday-Kumar193&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6&amp;title_color=24B8C4" alt="Languages used across public repositories" /></a>
-  <br /><br />
-  <a href="https://github.com/Uday-Kumar193"><img width="76%" src="https://streak-stats.demolab.com?user=Uday-Kumar193&amp;theme=tokyonight&amp;hide_border=true&amp;ring=24B8C4&amp;fire=24B8C4&amp;currStreakLabel=24B8C4" alt="GitHub contribution streak" /></a>
-  <br /><br />
-  <a href="https://github.com/Uday-Kumar193"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Uday-Kumar193&amp;bg_color=1A1B26&amp;color=9AAFCB&amp;line=24B8C4&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" /></a>
-</div><p align="center"><sub>Language statistics reflect public repository code, not proficiency. Cards may be cached or temporarily unavailable.</sub></p>🐍 Contribution Snake
-<!-- Requires .github/workflows/snake.yml to run successfully once. -->
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,matlab,javascript,html&theme=dark" alt="Programming Languages"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+### 🧠 Artificial Intelligence & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI and ML"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLTK-168C9E?style=for-the-badge"/>
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=html,js,react&theme=dark" alt="Web Development"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+### ⚙️ Tools & Development Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development Tools"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/SimScale-0080FF?style=for-the-badge"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📚 Technical Knowledge & Research Interests</b></summary>
+
+<br>
+
+### Artificial Intelligence
+
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing
+- Multi-label Classification
+- Recommendation Systems
+
+### Signal Processing
+
+- Digital Signal Processing
+- Time-Frequency Analysis
+- Short-Time Fourier Transform
+- Seismic Signal Analysis
+
+### Engineering
+
+- Control Systems
+- Embedded Systems
+- Aerospace Applications
+- Telemetry Systems
+- FEM and CFD Simulation
+
+### Currently Exploring
+
+- Advanced Deep Learning
+- Model Optimization
+- C++ and Data Structures
+- Scientific Machine Learning
+
+</details>
+
+---
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## GitHub Activity
+
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Uday-Kumar193/Uday-Kumar193/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Uday-Kumar193/Uday-Kumar193/output/github-snake.svg" />
-    <img width="100%" alt="Animated snake traversing my GitHub contributions" src="https://raw.githubusercontent.com/Uday-Kumar193/Uday-Kumar193/output/github-snake.svg" />
-  </picture>
-</div>Let's Connect
+
+<a href="https://github.com/Uday-Kumar193">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Uday-Kumar193&show_icons=true&theme=tokyonight&hide_border=true&title_color=24B8C4&icon_color=24B8C4" alt="GitHub Statistics"/>
+</a>
+
+<a href="https://github.com/Uday-Kumar193?tab=repositories">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uday-Kumar193&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=24B8C4" alt="Top Languages"/>
+</a>
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Uday-Kumar193&theme=tokyonight&hide_border=true&ring=24B8C4&fire=24B8C4&currStreakLabel=24B8C4" alt="GitHub Streak"/>
+
+<br><br>
+
+</div>
+
+### 📈 Contribution Activity Graph
+
 <div align="center">
-  <p>Interested in discussing AI for science, computer vision, signal processing, and intelligent engineering systems.</p>
-  <a href="https://www.linkedin.com/in/uday-kumar-2ba366291"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:uday739987@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Send an email" /></a>
-  <br /><br />
-  <i>Learning continuously, building intelligently, and solving real-world problems.</i>
-  <br /><br />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:168C9E,55:123B56,100:0D1117&amp;height=110&amp;section=footer" alt="" />
+
+<a href="https://github.com/Uday-Kumar193">
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Uday-Kumar193&bg_color=1A1B26&color=9AAFCB&line=24B8C4&point=FFFFFF&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Graph" alt="GitHub Activity Graph"/>
+</a>
+
+<sub>Statistics are based on GitHub activity. External cards may be temporarily unavailable.</sub>
+
+</div>
+
+---
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Uday-Kumar193/Uday-Kumar193/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Uday-Kumar193/Uday-Kumar193/output/github-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/Uday-Kumar193/Uday-Kumar193/output/github-snake.svg"
+    width="100%"
+  />
+</picture>
+
+</div>
+
+---
+
+<!-- ================= CONTACT ================= -->
+
+## Let's Connect
+
+<div align="center">
+
+<p>Interested in collaborating on Artificial Intelligence, Machine Learning, Scientific Research, Signal Processing, and Engineering Projects.</p>
+
+<a href="https://www.linkedin.com/in/uday-kumar-2ba366291">
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:uday739987@gmail.com">
+<img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Uday-Kumar193">
+<img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+### 💡 My Philosophy
+
+<i>"Learning continuously, building intelligently, and solving real-world problems."</i>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:168C9E,55:123B56,100:0D1117&height=120&section=footer" width="100%"/>
+
 </div>
