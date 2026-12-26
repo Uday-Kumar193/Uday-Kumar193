@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 90" width="880" height="90" role="img" aria-label="ESM-2 + GO to GNN Features to Integration to Multi-label Output">
+<style>rect{fill:#0D1117;stroke:#168C9E;stroke-width:2;animation:g 5s ease-in-out infinite}text{font:600 13px "Segoe UI",Ubuntu,sans-serif;fill:#E6F7FA;text-anchor:middle}line{stroke:#24B8C4;stroke-width:3;stroke-dasharray:6 6;animation:f .8s linear infinite}@keyframes f{to{stroke-dashoffset:-12}}@keyframes g{0%,30%,100%{stroke:#168C9E;fill:#0D1117}12%{stroke:#5EF2FF;fill:#123B56}}</style>
+<rect x="10" y="20" width="140" height="50" rx="10" style="animation-delay:0.0s"/><text x="80" y="50">ESM-2 + GO</text>
+<line x1="153" y1="45" x2="247" y2="45"/>
+<rect x="250" y="20" width="140" height="50" rx="10" style="animation-delay:0.8s"/><text x="320" y="50">GNN Features</text>
+<line x1="393" y1="45" x2="487" y2="45"/>
+<rect x="490" y="20" width="140" height="50" rx="10" style="animation-delay:1.6s"/><text x="560" y="50">Integration</text>
+<line x1="633" y1="45" x2="727" y2="45"/>
+<rect x="730" y="20" width="140" height="50" rx="10" style="animation-delay:2.4s"/><text x="800" y="50">Multi-label Output</text>
+</svg>

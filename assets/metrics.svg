@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="880" height="150" role="img" aria-label="883 indexed embeddings, 2.4x model compression, 90.3% test accuracy, 27.31 dB super-resolution PSNR">
+<style>
+.card{fill:#0D1117;stroke:#168C9E;stroke-width:2}
+.run{fill:none;stroke:#5EF2FF;stroke-width:3;stroke-linecap:round;stroke-dasharray:70 530;animation:run 4s linear infinite}
+.num{font:700 34px 'Segoe UI',Ubuntu,sans-serif;fill:#24B8C4;text-anchor:middle}
+.lbl{font:400 13px 'Segoe UI',Ubuntu,sans-serif;fill:#9AAFCB;text-anchor:middle}
+.g{animation:rise .9s ease-out both}
+@keyframes run{to{stroke-dashoffset:-600}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.g,.run{animation:none}}
+</style>
+<g class="g"><rect class="card" x="10" y="20" width="200" height="110" rx="14"/><rect class="run" x="10" y="20" width="200" height="110" rx="14"/><text class="num" x="110" y="76">883</text><text class="lbl" x="110" y="104">Indexed Embeddings</text></g>
+<g class="g" style="animation-delay:.2s"><rect class="card" x="230" y="20" width="200" height="110" rx="14"/><rect class="run" style="animation-delay:-1s" x="230" y="20" width="200" height="110" rx="14"/><text class="num" x="330" y="76">2.4×</text><text class="lbl" x="330" y="104">Model Compression</text></g>
+<g class="g" style="animation-delay:.4s"><rect class="card" x="450" y="20" width="200" height="110" rx="14"/><rect class="run" style="animation-delay:-2s" x="450" y="20" width="200" height="110" rx="14"/><text class="num" x="550" y="76">90.3%</text><text class="lbl" x="550" y="104">Test Accuracy</text></g>
+<g class="g" style="animation-delay:.6s"><rect class="card" x="670" y="20" width="200" height="110" rx="14"/><rect class="run" style="animation-delay:-3s" x="670" y="20" width="200" height="110" rx="14"/><text class="num" x="770" y="76">27.31 dB</text><text class="lbl" x="770" y="104">Super-Resolution PSNR</text></g>
+</svg>

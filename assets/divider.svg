@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 24" width="880" height="24">
+<style>.w{fill:none;stroke:#168C9E;stroke-width:2;opacity:.45}.p{fill:none;stroke:#24B8C4;stroke-width:3;stroke-linecap:round;stroke-dasharray:120 1100;animation:m 3.5s linear infinite}@keyframes m{from{stroke-dashoffset:120}to{stroke-dashoffset:-1100}}</style>
+<path class="w" d="M0 12H360l12-7 14 16 16-19 14 17 10-7H880"/>
+<path class="p" d="M0 12H360l12-7 14 16 16-19 14 17 10-7H880"/>
+</svg>
