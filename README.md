@@ -1,9 +1,8 @@
-
 <!-- ================= HEADER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123B56,100:168C9E&height=220&section=header&text=Uday%20Kumar&fontSize=65&fontColor=FFFFFF&fontAlignY=35&desc=AI%20Engineering%20%7C%20Electronics%20%7C%20Research&descSize=18&descAlignY=57&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123B56,100:168C9E&height=220&section=header&text=Uday%20Kumar&fontSize=65&fontColor=FFFFFF&fontAlignY=35&desc=AI%20Engineering%20%7C%20Electronics%20%7C%20Research&descSize=18&descAlignY=57&animation=twinkling"/>
 
 <h3>Electronics & Communication Engineering | NIT Calicut</h3>
 
@@ -45,7 +44,7 @@
 
 </div>
 
----
+<div align="center"><img width="100%" src="./assets/divider.svg" alt=""/></div>
 
 <!-- ================= ABOUT ME ================= -->
 
@@ -63,32 +62,9 @@ My interests include building LLM-powered applications, optimizing neural networ
 | ⚡ Engineering | Model Optimization, Computer Vision, Edge AI |
 | 💼 Open to | AI/ML, Generative AI and Research Roles |
 
-<div align="center">
+<div align="center"><img width="100%" src="./assets/metrics.svg" alt="883 embeddings, 2.4x compression, 90.3% accuracy, 27.31 dB PSNR"/></div>
 
-<table>
-<tr>
-<td align="center" width="25%">
-<h2>883</h2>
-<sub>Indexed Embeddings</sub>
-</td>
-<td align="center" width="25%">
-<h2>2.4×</h2>
-<sub>Model Compression</sub>
-</td>
-<td align="center" width="25%">
-<h2>90.3%</h2>
-<sub>Test Accuracy</sub>
-</td>
-<td align="center" width="25%">
-<h2>27.31 dB</h2>
-<sub>Super-Resolution PSNR</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
+<div align="center"><img width="100%" src="./assets/divider.svg" alt=""/></div>
 
 <!-- ================= PROJECTS ================= -->
 
@@ -253,7 +229,11 @@ My interests include building LLM-powered applications, optimizing neural networ
 
 </div>
 
----
+<div align="center"><img width="100%" src="./assets/divider.svg" alt=""/></div>
+
+**How ResearchIQ works**
+
+<div align="center"><img width="100%" src="./assets/rag.svg" alt="ResearchIQ retrieval pipeline"/></div>
 
 <!-- ================= RESEARCH ================= -->
 
@@ -296,36 +276,15 @@ My interests include building LLM-powered applications, optimizing neural networ
 </tr>
 </table>
 
-<details>
-<summary><b>🔬 View Research Architectures</b></summary>
-
-<br>
-
 **Protein Function Prediction**
 
-```mermaid
-flowchart LR
-    A[Protein Sequence] --> B[ESM-2 Embeddings]
-    C[Gene Ontology] --> D[GNN]
-    B --> E[Feature Integration]
-    D --> E
-    E --> F[Multi-label Prediction]
-```
+<div align="center"><img width="100%" src="./assets/protein.svg" alt="Protein function prediction pipeline"/></div>
 
 **Seismic P-Wave Detection**
 
-```mermaid
-flowchart LR
-    A[Seismic Waveform] --> B[4s Windows]
-    B --> C[STFT]
-    C --> D[Conv2D]
-    D --> E[BiLSTM]
-    E --> F[P-Wave Detection]
-```
+<div align="center"><img width="100%" src="./assets/seismic.svg" alt="Seismic detection pipeline"/></div>
 
-</details>
-
----
+<div align="center"><img width="100%" src="./assets/divider.svg" alt=""/></div>
 
 <!-- ================= EXPERIENCE ================= -->
 
@@ -351,7 +310,7 @@ Developed CanSat ground control software, worked on telemetry visualization, dro
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Simulation](https://img.shields.io/badge/Simulation-168C9E?style=flat-square)
 
----
+<div align="center"><img width="100%" src="./assets/divider.svg" alt=""/></div>
 
 <!-- ================= TECH STACK ================= -->
 
@@ -401,7 +360,7 @@ Developed CanSat ground control software, worked on telemetry visualization, dro
 
 </details>
 
----
+<div align="center"><img width="100%" src="./assets/divider.svg" alt=""/></div>
 
 <!-- ================= EDUCATION ================= -->
 
@@ -437,7 +396,7 @@ Developed CanSat ground control software, worked on telemetry visualization, dro
 
 </details>
 
----
+<div align="center"><img width="100%" src="./assets/divider.svg" alt=""/></div>
 
 <!-- ================= GITHUB ACTIVITY ================= -->
 
@@ -470,9 +429,6 @@ Developed CanSat ground control software, worked on telemetry visualization, dro
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
-<!-- Enable after confirming that the GitHub Actions workflow
-has generated the snake SVG files in the output branch.
-
 <div align="center">
 
 <picture>
@@ -483,9 +439,7 @@ has generated the snake SVG files in the output branch.
 
 </div>
 
--->
-
----
+<div align="center"><img width="100%" src="./assets/divider.svg" alt=""/></div>
 
 <!-- ================= CONTACT ================= -->
 
@@ -508,6 +462,6 @@ has generated the snake SVG files in the output branch.
 
 <i>Turning engineering knowledge into intelligent solutions.</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:168C9E,55:123B56,100:0D1117&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:168C9E,55:123B56,100:0D1117&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
