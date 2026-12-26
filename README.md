@@ -1,4 +1,3 @@
-
 <!-- ================= HEADER ================= -->
 
 <div align="center">
@@ -405,7 +404,7 @@ Developed CanSat ground control software, worked on telemetry visualization, dro
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Uday-Kumar193&show_icons=true&theme=tokyonight&hide_border=true&title_color=24B8C4&icon_color=24B8C4" alt="GitHub Statistics"/>
+<img width="49%" src="./profile/stats.svg" alt="GitHub Statistics"/>
 
 <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uday-Kumar193&layout=compact&theme=tokyonight&hide_border=true&title_color=24B8C4" alt="Top Languages"/>
 
