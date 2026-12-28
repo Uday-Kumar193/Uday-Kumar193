@@ -58,7 +58,7 @@ My interests include building LLM-powered applications, optimizing neural networ
 | :--- | :--- |
 | 🎓 Education | B.Tech ECE, NIT Calicut — 2023–2027 |
 | 🤖 AI Engineering | Generative AI, Multimodal RAG, LLMs |
-| 🔬 Research | Protein Function Prediction, Seismic AI |
+| 🔬 Research | CAFA-6 Protein Function Prediction, Seismic AI |
 | ⚡ Engineering | Model Optimization, Computer Vision, Edge AI |
 | 💼 Open to | AI/ML, Generative AI and Research Roles |
 
@@ -215,6 +215,7 @@ My interests include building LLM-powered applications, optimizing neural networ
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
+| CAFA-6 Protein Function Predictor | Hybrid ESM-2 + Sparse GO-DAG GCN + Cross-Attention + INT8 Cosine k-NN system (82k proteins, 6,500 GO classes) | [Code](https://github.com/Uday-Kumar193/cafa6-protein-function-prediction) · [Live Demo](https://cafa6-protein-function-prediction-d25cakjww7ij7bydkhgav7.streamlit.app/) |
 | SMS Spam Classifier | NLP classification using TF-IDF and Scikit-learn | [Code](https://github.com/Uday-Kumar193/sms-spam--classifier) · [Demo](https://sms-spam-classifier-hizh.onrender.com) |
 | Developer Portfolio | Personal engineering and research portfolio | [Code](https://github.com/Uday-Kumar193/udaykr-portfolio) |
 | CanSat Dashboard | Web-based ground control interface | [Code](https://github.com/Uday-Kumar193/Ground-Control-Software) |
@@ -243,25 +244,39 @@ My interests include building LLM-powered applications, optimizing neural networ
 <tr>
 <td width="50%" valign="top">
 
-<h3>🧬 Protein Function Prediction</h3>
+<h3>🧬 CAFA-6 Protein Function Prediction</h3>
 
-<b>CAFA-6 | Scientific Machine Learning</b>
+<img src="https://img.shields.io/badge/Scientific_ML-168C9E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Deployed_%26_Monitored-22C55E?style=flat-square"/>
 
-<p>Explored protein function prediction using ESM-2, graph neural networks, self-supervised learning and Gene Ontology features for multi-label classification.</p>
+<p>Hybrid multimodal system fusing ESM-2 / sequence encoders, a 2-layer sparse GO-DAG Residual GCN, taxonomy cross-attention and INT8-quantized Cosine k-NN homology transfer with True-Path propagation.</p>
+
+<b>82,404 proteins · 6,500 GO classes · 99.86% label acc · 0.931 wFmax</b>
 
 <p>
 <code>ESM-2</code>
-<code>GNN</code>
+<code>Sparse GCN</code>
+<code>Cross-Attention</code>
+<code>Cosine k-NN</code>
+<code>INT8 Quantization</code>
 <code>PyTorch</code>
-<code>Bioinformatics</code>
+<code>Streamlit</code>
 </p>
+
+<a href="https://github.com/Uday-Kumar193/cafa6-protein-function-prediction">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://cafa6-protein-function-prediction-d25cakjww7ij7bydkhgav7.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Demo-168C9E?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
 <h3>🌍 Seismic P-Wave Detection</h3>
 
-<b>Signal Processing | Ongoing Research</b>
+<img src="https://img.shields.io/badge/Signal_Processing-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Ongoing_Research-123B56?style=flat-square"/>
 
 <p>Developed a STEAD-based seismic detection pipeline using four-second windows, STFT features and Conv2D–BiLSTM classification.</p>
 
@@ -294,10 +309,11 @@ My interests include building LLM-powered applications, optimizing neural networ
 
 `May 2026 – July 2026`
 
-Worked on CAFA-6 protein function prediction using protein language models, graph neural networks and multimodal biological features.
+Built and deployed an end-to-end hybrid multimodal CAFA-6 protein function predictor combining ESM-2 / sequence encoders, a 2-layer sparse GO-DAG Residual GCN, taxonomy cross-attention and INT8-quantized 82,404-protein homology transfer across 6,500 Gene Ontology terms ([Code](https://github.com/Uday-Kumar193/cafa6-protein-function-prediction) · [Live App](https://cafa6-protein-function-prediction-d25cakjww7ij7bydkhgav7.streamlit.app/)).
 
 ![ESM-2](https://img.shields.io/badge/ESM--2-168C9E?style=flat-square)
 ![GNN](https://img.shields.io/badge/Graph_Neural_Networks-7C3AED?style=flat-square)
+![Deployed](https://img.shields.io/badge/Deployed_on_Streamlit-22C55E?style=flat-square)
 ![Research](https://img.shields.io/badge/Scientific_ML-123B56?style=flat-square)
 
 ### 🛰️ India Space Lab
@@ -348,14 +364,14 @@ Developed CanSat ground control software, worked on telemetry visualization, dro
 | :--- | :--- |
 | Programming | Python, SQL, C++, MATLAB, JavaScript |
 | Generative AI | RAG, LLM APIs, GPT, BERT, Transformers, Prompt Engineering |
-| Retrieval Systems | ChromaDB, FastEmbed, BM25, HNSW, RRF |
-| Deep Learning | CNN, RNN, LSTM, BiLSTM, GNN |
-| Model Optimization | Pruning, Quantization, ILP, Model Evaluation |
+| Retrieval Systems | ChromaDB, FastEmbed, BM25, HNSW, RRF, Cosine k-NN Homology Retrieval |
+| Deep Learning | CNN, RNN, LSTM, BiLSTM, Sparse GCN, Cross-Attention |
+| Model Optimization | Pruning, FP16 / INT8 Quantization, ILP, Model Calibration |
 | Computer Vision | YOLO, U-Net, Faster R-CNN, Image Segmentation |
 | Explainable AI | CAM, SHAP, LIME |
 | AI Engineering | FastAPI, Streamlit, PyMuPDF, NLTK |
-| Cloud & Deployment | Google Cloud (Basic), Streamlit Community Cloud |
-| Scientific ML | ESM-2, Bioinformatics, STFT, Signal Processing |
+| Cloud & Deployment | Google Cloud (Basic), Streamlit Community Cloud, GitHub Actions CI, HTTP/S Uptime Monitoring |
+| Scientific ML | ESM-2, Gene Ontology DAGs, Bioinformatics, STFT, Signal Processing |
 | Engineering | Embedded Systems, Control Systems, FEM/CFD |
 
 </details>
